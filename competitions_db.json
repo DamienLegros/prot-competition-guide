@@ -5725,5 +5725,43 @@
     "requirements": "",
     "contact": "",
     "added_date": "2026-12-01T14:31:14.358128"
+  },
+  "https://www.ensembl.info/2026/12/04/introducing-our-brand-new-ensembl-sequence-viewer/": {
+    "source": "Ensembl Blog",
+    "title": "Introducing our brand new Ensembl Sequence viewer",
+    "link": "https://www.ensembl.info/2026/12/04/introducing-our-brand-new-ensembl-sequence-viewer/",
+    "organizer": "EMBL-EBI",
+    "location": "Remote",
+    "team_size": "Check rules",
+    "prizes": "N/A",
+    "travel_grant": false,
+    "registration": "Free",
+    "eligibility": "Open to all",
+    "end_date": "2027-03-05",
+    "tags": [],
+    "description": "Introducing our brand new Ensembl Sequence viewer",
+    "how_to_apply": "",
+    "requirements": "",
+    "contact": "",
+    "added_date": "2026-12-05T06:16:00.050274"
+  },
+  "https://www.ensembl.org/sequence-viewer/": {
+    "source": "Ensembl Blog",
+    "title": "Sequence viewer",
+    "link": "https://www.ensembl.org/sequence-viewer/",
+    "organizer": "EMBL-EBI",
+    "location": "Remote",
+    "team_size": "Check rules",
+    "prizes": "N/A",
+    "travel_grant": false,
+    "registration": "Free",
+    "eligibility": "Open to all",
+    "end_date": "2027-03-05",
+    "tags": [],
+    "description": "The Sequence viewer lets you view and download sequences for a gene, transcript or genomic region in your selected genome.",
+    "how_to_apply": "",
+    "requirements": "",
+    "contact": "",
+    "added_date": "2026-12-05T06:16:00.050477"
   }
 }
