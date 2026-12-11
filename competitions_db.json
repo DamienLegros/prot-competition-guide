@@ -5782,5 +5782,24 @@
     "requirements": "",
     "contact": "",
     "added_date": "2026-12-09T09:54:48.589887"
+  },
+  "https://www.drivendata.org/competitions/314/data-to-discovery-propose/": {
+    "source": "DrivenData",
+    "title": "NEW! CONCEPT COMPETITION",
+    "link": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+    "organizer": "DrivenData",
+    "location": "Online",
+    "team_size": "Check rules",
+    "prizes": "Prizes + Social impact",
+    "travel_grant": false,
+    "registration": "Free",
+    "eligibility": "Open to all",
+    "end_date": "2027-03-11",
+    "tags": [],
+    "description": "NEW! CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings ...",
+    "how_to_apply": "",
+    "requirements": "",
+    "contact": "",
+    "added_date": "2026-12-11T13:52:14.249188"
   }
 }
