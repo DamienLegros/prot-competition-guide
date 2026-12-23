@@ -5801,5 +5801,24 @@
     "requirements": "",
     "contact": "",
     "added_date": "2026-12-11T13:52:14.249188"
+  },
+  "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/": {
+    "source": "DrivenData",
+    "title": "AI & Social Science Prediction League",
+    "link": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+    "organizer": "DrivenData",
+    "location": "Online",
+    "team_size": "Check rules",
+    "prizes": "Prizes + Social impact",
+    "travel_grant": false,
+    "registration": "Free",
+    "eligibility": "Open to all",
+    "end_date": "2027-03-23",
+    "tags": [],
+    "description": "AI & Social Science Prediction League",
+    "how_to_apply": "",
+    "requirements": "",
+    "contact": "",
+    "added_date": "2026-12-23T04:55:59.775878"
   }
 }
